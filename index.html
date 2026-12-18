@@ -225,7 +225,7 @@ const bcls={'推荐':'b-rec','避雷':'b-bad','争议':'b-warn','提及':'b-men'
 const CL=['#2f5d8a','#4a7fb5','#7ba3cc','#b3c9de'];  // 蓝色系：推荐/争议/避雷/提及
 ['推荐','争议','避雷','提及'].forEach(s=>$('#n'+s).textContent=ITEMS.filter(x=>x.sentiment===s).length);
 function fillSel(sel,vals){vals.forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;sel.appendChild(o)})}
-fillSel($('#scat'),[...new Set(ITEMS.map(x=>x.category))].sort());
+// 类别已改为品类 chips（#subchips），不再有 #scat 下拉
 $('#rankCount').textContent=RANK.length;
 
 // 态度分布条
